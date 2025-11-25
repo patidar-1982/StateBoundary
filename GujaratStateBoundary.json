@@ -1,0 +1,36 @@
+{
+"type": "FeatureCollection",
+"name": "Gujarat_Districts",
+"features": [
+{
+"type": "Feature",
+"properties": { "DISTRICT": "Ahmedabad" },
+"geometry": { "type": "Polygon", "coordinates": [[[72.3,23.25],[72.45,23.1],[72.7,23.2],[72.55,23.4],[72.3,23.25]]] }
+},
+{
+"type": "Feature",
+"properties": { "DISTRICT": "Vadodara" },
+"geometry": { "type": "Polygon", "coordinates": [[[73.0,22.3],[73.3,22.2],[73.4,22.4],[73.1,22.5],[73.0,22.3]]] }
+},
+{
+"type": "Feature",
+"properties": { "DISTRICT": "Surat" },
+"geometry": { "type": "Polygon", "coordinates": [[[72.8,21.1],[73.1,21.0],[73.2,21.2],[72.9,21.3],[72.8,21.1]]] }
+},
+{
+"type": "Feature",
+"properties": { "DISTRICT": "Rajkot" },
+"geometry": { "type": "Polygon", "coordinates": [[[70.7,22.2],[70.9,22.0],[71.2,22.2],[71.0,22.4],[70.7,22.2]]] }
+},
+{
+"type": "Feature",
+"properties": { "DISTRICT": "Bhavnagar" },
+"geometry": { "type": "Polygon", "coordinates": [[[72.0,21.8],[72.3,21.7],[72.4,21.9],[72.1,22.0],[72.0,21.8]]] }
+},
+{
+"type": "Feature",
+"properties": { "DISTRICT": "Gandhinagar" },
+"geometry": { "type": "Polygon", "coordinates": [[[72.4,23.3],[72.55,23.15],[72.7,23.25],[72.55,23.4],[72.4,23.3]]] }
+}
+]
+}
